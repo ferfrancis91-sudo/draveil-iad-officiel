@@ -234,6 +234,15 @@ footer a:hover{color:#fff}
 #cookieAccept{background:var(--iad-navy);color:#fff}
 #cookieDecline{background:var(--iad-tint-2);color:var(--iad-navy);border:1px solid var(--line)}
 @media(max-width:860px){.cookie-banner{bottom:84px}}
+/* faq */
+.faq-in{display:grid;grid-template-columns:.9fr 1.4fr;gap:56px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;list-style:none;font-family:'Sora';font-weight:600;font-size:1.06rem;color:var(--iad-navy);display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:var(--iad-blue);line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--ink-soft);margin-top:12px}
+@media(max-width:860px){.faq-in{grid-template-columns:1fr;gap:10px}}
 </style>
 <script type="application/ld+json">
 {
@@ -300,6 +309,35 @@ footer a:hover{color:#fff}
      "position": 2,
      "name": "Mainville",
      "item": "https://estimation-draveil-montgeron.fr/mainville.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quel est le prix au m² à Mainville ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "À Draveil, comptez en moyenne 3 000 à 3 650 €/m² pour une maison et 2 950 à 3 220 €/m² pour un appartement (MeilleursAgents, PAP, SeLoger, sept. 2026). À Mainville, l'emplacement, l'état de la maison et la proximité de la forêt comptent beaucoup : seule une visite permet de préciser le prix."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Où se trouve le quartier de Mainville ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sur le plateau de Draveil, en lisière de la forêt de Sénart. Ses ruelles anciennes s'organisent autour de la place d'Armes, le cœur historique du hameau."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quel conseiller immobilier contacter à Mainville ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Je suis Francis Fernandes, conseiller immobilier indépendant du réseau iad. Je vis à Draveil depuis plus de 25 ans et je connais bien ce quartier. Vous avez un seul interlocuteur, joignable au 06 16 12 77 18."
+     }
     }
    ]
   }
@@ -397,7 +435,7 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <div>
       <span class="eyebrow">Conseiller iad · Quartier Mainville, Draveil</span>
-      <h1>Mainville, le <em>berceau historique</em> de Draveil.</h1>
+      <h1>Conseiller immobilier à Mainville, Draveil, <em>le berceau historique de la ville.</em></h1>
       <p class="lead">Considéré comme le berceau de Draveil, Mainville a conservé son caractère de hameau : place d&#x27;Armes, chapelle Saint-Honoré, ruelles anciennes en lisière de la forêt de Sénart. Francis Fernandes, conseiller iad du secteur, connaît chaque rue de ce quartier familial et recherché.</p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="estimation.html">🏠 Estimer mon bien à Mainville</a>
@@ -473,7 +511,18 @@ footer a:hover{color:#fff}
       <div class="av reveal"><div class="stars">★★★★★</div><p>« Je recommande vivement M. Fernandes pour son sérieux, sa disponibilité et son implication. Il prend vraiment le temps de comprendre mes besoins et mes critères, tout en me donnant des conseils pertinents et honnêtes. »</p><small>Liliana F. · Avis Google</small></div>
       <div class="av reveal"><div class="stars">★★★★★</div><p>« Francis est très professionnel et à l'écoute. Je le recommande sans hésiter ! »</p><small>Pierre · Avis Google</small></div>
     </div>
-    <div class="av-cta reveal"><a class="btn btn-gold" href="https://www.google.com/maps?cid=893109094082327236" target="_blank" rel="noopener">⭐ Voir mes avis sur Google</a></div>
+    <div class="av-cta reveal"><a class="btn btn-gold" href="https://www.google.com/maps?cid=893109094082327236" target="_blank" rel="noopener">⭐ Voir mes avis sur Google</a><a class="btn btn-ghost" style="color:var(--iad-navy);border-color:var(--iad-navy)" href="https://www.immodvisor.com/professionnels/mandataire-immobilier/pro/iad-france-francis-fernandes-90978" target="_blank" rel="noopener">Voir mes avis sur Immodvisor</a></div>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="wrap faq-in">
+    <div class="sec-head reveal"><span class="eyebrow">Questions fréquentes</span><h2>Votre projet à Mainville</h2><p>Une autre question ? Écrivez-moi, je réponds personnellement.</p></div>
+    <div class="reveal">
+      <details open><summary>Quel est le prix au m² à Mainville ?</summary><p>À Draveil, comptez en moyenne 3 000 à 3 650 €/m² pour une maison et 2 950 à 3 220 €/m² pour un appartement (MeilleursAgents, PAP, SeLoger, sept. 2026). À Mainville, l'emplacement, l'état de la maison et la proximité de la forêt comptent beaucoup : seule une visite permet de préciser le prix.</p></details>
+      <details><summary>Où se trouve le quartier de Mainville ?</summary><p>Sur le plateau de Draveil, en lisière de la forêt de Sénart. Ses ruelles anciennes s'organisent autour de la place d'Armes, le cœur historique du hameau.</p></details>
+      <details><summary>Quel conseiller immobilier contacter à Mainville ?</summary><p>Je suis Francis Fernandes, conseiller immobilier indépendant du réseau iad. Je vis à Draveil depuis plus de 25 ans et je connais bien ce quartier. Vous avez un seul interlocuteur, joignable au 06 16 12 77 18.</p></details>
+    </div>
   </div>
 </section>
 
